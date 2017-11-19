@@ -15,7 +15,7 @@
   * Install the gems used by Hardsploit
 
 
-  if you use GCC > 5.4 you need to use GCC 5.4 at least to be sure qtbindings gem can be compile without any issue, to do that (KX UPDATE: On kali just set them as follows) :
+  if you use GCC > 5.4 you need to use GCC 5.4 at least to be sure qtbindings gem can be compile without any issue, to do that (KX UPDATE 2017-08: On kali just set them as follows) :
   ```
   export CC=gcc
   export CXX=g++
