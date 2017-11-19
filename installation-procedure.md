@@ -4,7 +4,7 @@
 
   * Open a new terminal on the desktop
 
-  ![open-terminal](pictures/installation-procedure/terminal.png)
+  ![open-terminal](pictures/terminal.png)
 
   * Install packages needed (ruby must be >= 2.1) with the following command:
 
@@ -39,11 +39,11 @@
 
    At the opening you will have in the console either this message:
 
-   ![usb-ok](pictures/installation-procedure/usb_ok.png)
+   ![usb-ok](pictures/usb_ok.png)
 
    Or this one:
 
-   ![usb-nok](pictures/installation-procedure/usb_nok.png)
+   ![usb-nok](pictures/usb_nok.png)
 
   If you have this last one, please check your USB connectivity. Don't forget that if you are using a virtual machine you have to attach Hardsploit to it.
   Hardsploit doesn't manage hotswap yet so you will have to
