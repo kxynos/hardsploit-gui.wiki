@@ -1,12 +1,12 @@
 # HARDSPLOIT GUI DOCUMENTATION
-* SUMMARY
-    * [INTRODUCTION AND REQUIREMENTS](intro-and-requirements)
+* SUMMARY (partial Wiki by KX)
+    * [INTRODUCTION AND REQUIREMENTS]
     * [INSTALLATION PROCEDURE](installation-procedure)
-    * [COMPONENT MANAGEMENT](component-management)
-    * [COMPONENT CREATION](component-creation)
-    * [COMPONENT COMMANDS](component-commands)
-    * [COMPONENT WIRING](component-wiring)
+    * [COMPONENT MANAGEMENT]
+    * [COMPONENT CREATION]
+    * [COMPONENT COMMANDS]
+    * [COMPONENT WIRING]
 
 
 * MISC
-    * [UC FIRMWARE UPDATE](uc-firmware-update)
+    * [UC FIRMWARE UPDATE]
