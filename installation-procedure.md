@@ -1,3 +1,9 @@
+# CLONE GIT REPO ON LINUX
+
+  ```
+ git clone --recursive https://github.com/OPALESECURITY/hardsploit-gui
+  ```
+
 # INSTALLING THE GUI
 
 * Step by step installation (Kali Linux, Debian or Uuntu & Mac Os is supported by homebrew)
